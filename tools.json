@@ -141,6 +141,16 @@
   ],
   "devops_deployment": [
     {
+      "name": "BloodKit",
+      "description": "CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation",
+      "url": "https://github.com/z99wE/BloodKit",
+      "pricing": "Free (MIT)",
+      "category": "DevOps & Deployment",
+      "features": ["Wasm packaging", "ABI compatibility checks", "CI release validation", "GitHub Action"],
+      "pros": ["Zero runtime dependencies", "MIT licensed"],
+      "cons": ["Early-stage (v0.1.x)"]
+    },
+    {
       "name": "Docker",
       "description": "Container platform",
       "url": "https://www.docker.com",
